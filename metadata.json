@@ -1,0 +1,6 @@
+{
+  "name": "Semika & Pratik | Digital Scrapbook",
+  "description": "A beautiful, premium digital heirloom and memory scrapbook for Semika and Pratik to preserve their sweet moments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
